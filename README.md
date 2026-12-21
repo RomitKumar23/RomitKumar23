@@ -54,7 +54,7 @@ Multi-user document Q&A over PDFs, Word docs and text, with streamed answers and
 
 Per-user isolation, JWT auth, overlapping-window chunking and live token streaming.
 
-<a href="https://github.com/RomitKumar23/rag-doc-intelligence"><img src="https://raw.githubusercontent.com/RomitKumar23/rag-doc-intelligence/main/docs/screenshots/03-chat-with-citations.png" alt="RAG chat with citations"/></a>
+<a href="https://github.com/RomitKumar23/rag-doc-intelligence"><img src="https://raw.githubusercontent.com/RomitKumar23/rag-doc-intelligence/master/docs/screenshots/03-chat-with-citations.png" alt="RAG chat with citations"/></a>
 
 </td>
 </tr>
